@@ -80,7 +80,7 @@ function generateFullSidebar() {
   const courseItems = generateSidebarFromDir(docsPath);
   
   // 按学期分组
-  const semesters = ['大一上', '大一下', '大二上', '大二下'];
+  const semesters = ['大一上', '大一下', '大二上', '大二下', '大三上', '大三下', '大四上', '大四下'];
   
   for (const semester of semesters) {
     const semesterItem = courseItems.find(item => item.text === semester);

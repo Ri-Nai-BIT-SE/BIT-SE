@@ -28,7 +28,8 @@ BIT-SE/
 │   ├── 大一上/            # 大一上学期课程
 │   ├── 大一下/            # 大一下学期课程
 │   ├── 大二上/            # 大二上学期课程
-│   └── 大二下/            # 大二下学期课程
+│   ├── 大二下/            # 大二下学期课程
+│   └── 大三上/            # 大三上学期课程
 ├── scripts/               # 构建脚本
 │   ├── generate-articles-data.js
 │   └── generate-sidebar.js
@@ -57,10 +58,9 @@ pnpm install
 
 ### 本地开发
 
-```bash
-# 生成数据
-pnpm run generate-data
+数据由 VitePress 的 data loader 在构建时自动生成，无需手动运行 `generate-data`。
 
+```bash
 # 启动开发服务器
 pnpm run docs:dev
 ```

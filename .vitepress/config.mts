@@ -1,5 +1,5 @@
 import { defineConfig } from 'vitepress'
-import { sidebarData } from './data/sidebar.js'
+import { sidebarData } from './data/sidebar'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
